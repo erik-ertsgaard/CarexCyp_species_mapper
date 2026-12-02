@@ -146,7 +146,7 @@
         </div>
       </div>
       <input id="search" type="search" placeholder="Search species…" autocomplete="off" />
-      <div class="hint">Click a tip or node to toggle selection · multiple selections combine · selected species appear bold and in colour</div>
+      <div class="hint">Click a tip or node to toggle selection · multiple selections combine · selected species appear bold and in color</div>
     </header>
     <div id="tree-scroll">
       <svg id="tree-svg" xmlns="http://www.w3.org/2000/svg"></svg>
@@ -210,7 +210,7 @@ function normalizeRow(obj) {
   return out;
 }
 
-/* ---- species colours ---- */
+/* ---- species colors ---- */
 const speciesColorMap = new Map();
 function assignSpeciesColors() {
   speciesColorMap.clear();
@@ -666,7 +666,7 @@ function ensureLegend() {
         <span>Herbarium, collected &lt; 1980</span>
       </div>
 
-      <div class="legend-note">Colour = species</div>
+      <div class="legend-note">Color = species</div>
     `;
     L.DomEvent.disableClickPropagation(div);
     return div;
