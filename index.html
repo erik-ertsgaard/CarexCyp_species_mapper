@@ -778,7 +778,7 @@ function markerSvg(occ) {
 }
   
 for (const { occ, lat, lon } of pts) {
-  const label = occ.scientificname2 || occ.species || '';
+  const label = occ.species || '';
   const icon = L.divIcon({
     html: markerSvg(occ),
     className: 'occ-marker',
@@ -867,7 +867,7 @@ function buildPopup(occ) {
         <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${dot};margin-right:6px;vertical-align:middle"></span>
         ${esc(sci)}
       </div>
-      ${authored ? `<div class="pop-accepted">Recorded as: <i>${esc(authored)}</i></div>` : ''}
+      ${authored ? `<div class="pop-accepted">Original ID: <i>${esc(authored)}</i></div>` : ''}
       <div class="pop-rows">${rows.join('')}</div>
       <div class="pop-img-slot"></div>
       ${gbifUrl ? `<a class="pop-link" href="${gbifUrl}" target="_blank" rel="noopener">View record on GBIF ↗</a>` : ''}
