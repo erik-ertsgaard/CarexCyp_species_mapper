@@ -613,7 +613,7 @@ const satelliteLayer = L.tileLayer(
   maxNativeZoom: 18,
   maxZoom: 19,
   attribution:
-    'Imagery &copy; <a href="https://www.esri.com/">Esri</a>, Maxar, Earthstar Geographics, GIS User Community'
+    'Imagery &copy; <a href="https://www.esri.com/">ESRI</a>, Maxar, Earthstar Geographics, GIS User Community'
 });
 
 /* ---- optional place-name overlay (mostly useful on satellite) ---- */
@@ -626,7 +626,7 @@ const labelsLayer = L.tileLayer(
 
 /* ---- layer switcher (top-left by default; keep it away from your filter button) ---- */
 L.control.layers(
-  { 'OpenStreetMap': osmLayer, 'Satellite (Esri)': satelliteLayer },
+  { 'OpenStreetMap': osmLayer, 'Satellite (ESRI)': satelliteLayer },
   { 'Place labels': labelsLayer },
   { position: 'bottomright', collapsed: true }
 ).addTo(map);
